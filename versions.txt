@@ -1,0 +1,15 @@
+pAak1xhyZAkG/cdrwJUnkyTbsV7UJNQKFjXCGvg5QKXItP2571ugZQ4hJqfa+pJJ0+0gpl34vDMtk/B3ZKI1CQ==
+{
+ "mac": {
+  "at": "1.6",
+  "files": [
+   {
+    "as": "program",
+    "name": "yava-stream-mac-1.6",
+    "sha256": "6a9933c0630f7609b81d128489581ace45b3ed27906802d868d83a4d1c9f752d",
+    "size": 16293552
+   }
+  ],
+  "version": "1.6"
+ }
+}
