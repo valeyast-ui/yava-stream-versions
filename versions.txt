@@ -1,15 +1,27 @@
-pAak1xhyZAkG/cdrwJUnkyTbsV7UJNQKFjXCGvg5QKXItP2571ugZQ4hJqfa+pJJ0+0gpl34vDMtk/B3ZKI1CQ==
+Nmpgt0OrEvcaQBL2nlBY3I0nq3x9g/VOV4gMEQ9rl5Shqv9POi5EiXXL6uW0aoHiDVLIB/lCihzTtdfiTmwCBw==
 {
  "mac": {
-  "at": "1.6",
+  "at": "1.8",
   "files": [
    {
     "as": "program",
-    "name": "yava-stream-mac-1.6",
-    "sha256": "6a9933c0630f7609b81d128489581ace45b3ed27906802d868d83a4d1c9f752d",
-    "size": 16293552
+    "name": "yava-stream-mac-1.8",
+    "sha256": "5247ef1cd9a852556c190352faf79bab125f27da4484230de17eaa7ca9b8c71a",
+    "size": 16297680
    }
   ],
-  "version": "1.6"
+  "version": "1.8"
+ },
+ "windows": {
+  "at": "1.8",
+  "files": [
+   {
+    "as": "program",
+    "name": "yava-stream-windows-1.8.exe",
+    "sha256": "d6b8453b7fcb71ce3025757558b08662d03fe45e70081ce7e4be2cad51c1c6ec",
+    "size": 8562176
+   }
+  ],
+  "version": "1.8"
  }
 }
