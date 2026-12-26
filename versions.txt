@@ -1,4 +1,4 @@
-mYaggMLucaJHfKShrS4nnQcwBdjaZpj3gN25Er/aX2aPsSSW4HtZBilSlERgIDeks5bMqUlNu99y2ZG/2oBRCQ==
+fabXrqP06QDx1uKr/HJtoLTSjLGUUaXBdu5UoqBgHIULn/2TFGcuxaBQ7vSNjBEv/eXFHUDvNWAilLwb8ds4AA==
 {
  "android": {
   "at": "1.8",
@@ -6,8 +6,8 @@ mYaggMLucaJHfKShrS4nnQcwBdjaZpj3gN25Er/aX2aPsSSW4HtZBilSlERgIDeks5bMqUlNu99y2ZG/
    {
     "as": "program",
     "name": "yava-stream-android-1.8.apk",
-    "sha256": "ae55746671e436410cdb953c31faf01ca8bde45ace19dceae03c007057c172ce",
-    "size": 3133873
+    "sha256": "93b1cf84e06278f87f6eb4800e73c1f9a0a6e8a6349f121a0b531c72e4043bf4",
+    "size": 3133825
    }
   ],
   "version": "1.8"
