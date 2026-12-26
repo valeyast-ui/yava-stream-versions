@@ -1,5 +1,17 @@
-Nmpgt0OrEvcaQBL2nlBY3I0nq3x9g/VOV4gMEQ9rl5Shqv9POi5EiXXL6uW0aoHiDVLIB/lCihzTtdfiTmwCBw==
+mYaggMLucaJHfKShrS4nnQcwBdjaZpj3gN25Er/aX2aPsSSW4HtZBilSlERgIDeks5bMqUlNu99y2ZG/2oBRCQ==
 {
+ "android": {
+  "at": "1.8",
+  "files": [
+   {
+    "as": "program",
+    "name": "yava-stream-android-1.8.apk",
+    "sha256": "ae55746671e436410cdb953c31faf01ca8bde45ace19dceae03c007057c172ce",
+    "size": 3133873
+   }
+  ],
+  "version": "1.8"
+ },
  "mac": {
   "at": "1.8",
   "files": [
