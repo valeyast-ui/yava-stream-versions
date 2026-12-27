@@ -1,16 +1,16 @@
-fabXrqP06QDx1uKr/HJtoLTSjLGUUaXBdu5UoqBgHIULn/2TFGcuxaBQ7vSNjBEv/eXFHUDvNWAilLwb8ds4AA==
+4Isv2BR71XriE081lNtByFDRHHFl7/D5gaksqvdL0k5J3QRbyrrtF6lN5p9Vxxy8ejvVro8IVWSyB/YU6bZQDg==
 {
  "android": {
-  "at": "1.8",
+  "at": "1.9",
   "files": [
    {
     "as": "program",
-    "name": "yava-stream-android-1.8.apk",
-    "sha256": "93b1cf84e06278f87f6eb4800e73c1f9a0a6e8a6349f121a0b531c72e4043bf4",
-    "size": 3133825
+    "name": "yava-stream-android-1.9.apk",
+    "sha256": "de3a82de93ff242b81fbe2bbee8339770b063ae6ea6dde9e80f640cb731f331e",
+    "size": 3135509
    }
   ],
-  "version": "1.8"
+  "version": "1.9"
  },
  "mac": {
   "at": "1.8",
