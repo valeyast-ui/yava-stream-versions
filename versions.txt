@@ -1,39 +1,39 @@
-EIzH8PZk7TzLJu7W4RE3UCYj6LWR7wQH6XgSyaqPh1MgyPb3zZfJ1YhUF6C67e4woip/0TmDsAsiYS2rr4zjAQ==
+UBU8QBjfoeQJ1vnLYa6N9r8+/O7oFnOGyuavMCQSD4Ts3EkvUpnVt8JjZOCMIbktFttXLt9GAQBOWaqQE3luCg==
 {
  "android": {
-  "at": "2.0",
+  "at": "2.1",
   "files": [
    {
     "as": "program",
-    "name": "yava-stream-android-2.0.apk",
-    "sha256": "6b60cc50a11275682e17c3b89ae5ef4d7e8bd82893893723d3e6703729b317ba",
-    "size": 3139105
+    "name": "yava-stream-android-2.1.apk",
+    "sha256": "ebc739be3aaa4201326ebe793e31ab0786cdc27afb7f87bdcab7acfb2b9147b9",
+    "size": 3142805
    }
   ],
-  "version": "2.0"
+  "version": "2.1"
  },
  "mac": {
-  "at": "2.0",
+  "at": "2.1",
   "files": [
    {
     "as": "program",
-    "name": "yava-stream-mac-2.0",
-    "sha256": "4d7c26eeb896aacc27b6e5770b367d208d1c295e865cb2ae4ba4eea771b477d1",
-    "size": 16334944
+    "name": "yava-stream-mac-2.1",
+    "sha256": "42a7ea4acbb06e463bfad9d99a7dd954b8380f5ee15d111c20101a083b555d7b",
+    "size": 16363856
    }
   ],
-  "version": "2.0"
+  "version": "2.1"
  },
  "windows": {
-  "at": "2.0",
+  "at": "2.1",
   "files": [
    {
     "as": "program",
-    "name": "yava-stream-windows-2.0.exe",
-    "sha256": "c3e1339025aa224f4bb0d35b5fc0f5fff085f283c4ea2b58c0eb098e4a7f53e1",
-    "size": 8586752
+    "name": "yava-stream-windows-2.1.exe",
+    "sha256": "1315b525c11e24f74edd8d9c179ba41e4e91496e3fa3c0c0cf0aed3286d7571c",
+    "size": 8596480
    }
   ],
-  "version": "2.0"
+  "version": "2.1"
  }
 }
